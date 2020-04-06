@@ -1,2 +1,3 @@
-BioHPS
-IMAGING
+Home
+
+Introduction to BioHPS
