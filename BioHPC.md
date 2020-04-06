@@ -22,8 +22,8 @@ BioHPC is a high-performance computing environment at UT Southwestern Medical Ce
 
 One of the most convenient ways to interact with BioHPC is through a virtual graphical user interface (e.g., GUI). This is the equivalent of being able to have a high-performance computer at your desktop. In reality, the desktop is a virtual desktop, located on BioHPC’s servers, and all you are doing is sending the image of the virtual desktop to your machine. The data itself is all located on BioHPC, which facilitates fast read/write times, highly parallel processing, and large amounts of RAM, regardless of your own personal computer’s specifications. To launch a virtual machine, follow these steps:
 
-• You must first be on the UT Southwestern System Intranet. If you are on campus using either WiFi or the Local Area Network (LAN), then you are fine. If you are off campus, then you will need to secure a Virtual Private Network: [https://www.utsouthwestern.net/ intranet/administration/information-resources/remote-access/](https://www.utsouthwestern.net/ intranet/administration/information-resources/remote-access/).
-• I recommend using the internet browsers Chrome or Firefox. Safari by Apple will alter filenames in subsequent steps that can interfere with launching the Web Visualization GUI.
-• If this is your first time, you will need a Virtual Network Connection (VNC) program, and
+• You must first be on the UT Southwestern System Intranet. If you are on campus using either WiFi or the Local Area Network (LAN), then you are fine. If you are off campus, then you will need to secure a Virtual Private Network: *[https://www.utsouthwestern.net/ intranet/administration/information-resources/remote-access/](https://www.utsouthwestern.net/ intranet/administration/information-resources/remote-access/).
+*• I recommend using the internet browsers Chrome or Firefox. Safari by Apple will alter filenames in subsequent steps that can interfere with launching the Web Visualization GUI.
+*• If this is your first time, you will need a Virtual Network Connection (VNC) program, and
 [TurboVNC](https://www.turbovnc.org/) is recommended.
-• Go to the Web Visualization GUI Access page on BIoHPC. [Web Visualization GUI Access ](https://portal.biohpc.swmed. edu/terminal/webgui/)
+*• Go to the Web Visualization GUI Access page on BIoHPC. *[Web Visualization GUI Access ](https://portal.biohpc.swmed. edu/terminal/webgui/)
