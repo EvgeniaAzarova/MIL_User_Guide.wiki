@@ -56,3 +56,5 @@ Go to the Web Visualization GUI Access page on BIoHPC. https://portal.biohpc.swm
 
 Figure 1.1: Options provided for different interactive visualization jobs.
 ![screenshot1](https://user-images.githubusercontent.com/52466685/78615367-ef810a80-7836-11ea-8a67-4af2a6174f64.png)
+
+• After launching the job, the screen should refresh. It is not uncommon for the job to state that it is ’pending a cluster slot, or provisioning. Please wait...” If it stays this way for more than a few moments, try refreshing your browser. Once successfully launched, you will be presented with a screen as shown in Figure 1.2. Select the link ”Connect with VNC client.” This will download a text file that ends in .vnc to your Downloads folder (or equilvalent). Open this file. You may need to associate it with TurboVNC if the filetype is not recognized by your computer. This should launch a virtual desktop with [TurboVNC](https://www.turbovnc.org/) that resembles the one shown in Figure 1.3. Congratulations, you are now in the matrix.
