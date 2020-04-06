@@ -52,7 +52,7 @@ You must first be on the UT Southwestern System Intranet. If you are on campus u
 [TurboVNC](https://www.turbovnc.org/) is recommended.
 Go to the Web Visualization GUI Access page on BIoHPC. https://portal.biohpc.swmed.edu/terminal/webgui/
 
-•Launch a new WebGUI job type. There are several options, and each one in the list is associated with a brief description as shown in Figure. For standard use, the 32GB node is sufficient. If you are working with larger datasets, or doing something requiring parallel processing, the 256GB node is necessary. The GPU nodes are only necessary for programs that can utilize it, like CUDA, Ilastik, or Amira. Press the button that specifies to ”Launch Job”. If there are not any available WebGUI nodes, then you will be put on a waiting list and notified when it becomes available.
+•Launch a new WebGUI job type. There are several options, and each one in the list is associated with a brief description as shown in Figure 1.1. For standard use, the 32GB node is sufficient. If you are working with larger datasets, or doing something requiring parallel processing, the 256GB node is necessary. The GPU nodes are only necessary for programs that can utilize it, like CUDA, Ilastik, or Amira. Press the button that specifies to ”Launch Job”. If there are not any available WebGUI nodes, then you will be put on a waiting list and notified when it becomes available.
 
 Figure 1.1: Options provided for different interactive visualization jobs.
 ![screenshot1](https://user-images.githubusercontent.com/52466685/78615367-ef810a80-7836-11ea-8a67-4af2a6174f64.png)
