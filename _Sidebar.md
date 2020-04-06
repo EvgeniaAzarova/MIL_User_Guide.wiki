@@ -1,3 +1,2 @@
-Home
-
-Introduction to BioHPS
+**Wiki**
+ 
