@@ -69,3 +69,8 @@ Go to the Web Visualization GUI Access page on BIoHPC. https://portal.biohpc.swm
 
 ``Figure 1.2: Successfully launched interactive visualization node.``
 ***
+
+![screenshot3](https://user-images.githubusercontent.com/52466685/78616407-c0b86380-7839-11ea-9440-66c0ed58bddd.png)
+
+``Figure 1.3: The RedHat linux computing desktop.``
+***
