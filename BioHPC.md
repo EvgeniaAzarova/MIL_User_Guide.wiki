@@ -78,7 +78,7 @@ Go to the Web Visualization GUI Access page on BIoHPC. https://portal.biohpc.swm
 
 ***
 
-Loading a Module
+**Loading a Module**
 ***
 
 BioHPC has a large array of different programs, also known as modules, that you can use to execute your research. These must be loaded each time, or you must tell Linux that you want them loaded every time you open a new WebGUI session.
