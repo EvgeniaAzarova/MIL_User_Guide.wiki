@@ -74,3 +74,6 @@ Go to the Web Visualization GUI Access page on BIoHPC. https://portal.biohpc.swm
 
 ``Figure 1.3: The RedHat linux computing desktop.``
 ***
+
+**Navigating The Filesystem**
+***
