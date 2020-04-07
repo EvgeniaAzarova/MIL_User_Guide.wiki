@@ -6,12 +6,12 @@ Please request access to the AdvancedImaging repository by e-mailing kevin.dean@
 
 * Windows
 
-Install Git for Windows: https://gitforwindows.org/
+*Install Git for Windows: https://gitforwindows.org/
 
-Install TortoiseGIT: https://tortoisegit.org/
+*Install TortoiseGIT: https://tortoisegit.org/
 
-Install PuttyGen: https://www.chiark.greenend.org.uk/∼sgtatham/putty/latest.html
+*Install PuttyGen: https://www.chiark.greenend.org.uk/∼sgtatham/putty/latest.html
 
-Open PuttyGen, generate an SSH key, and save both your public and private keys somewhere known on your computer.
+*Open PuttyGen, generate an SSH key, and save both your public and private keys somewhere known on your computer.
  
-Copy the key itself, which begins with ssh-rsa, and add the SSH key to your https://git.biohpc.swmed.edu/profile/keys page.
+*Copy the key itself, which begins with ssh-rsa, and add the SSH key to your https://git.biohpc.swmed.edu/profile/keys page.
