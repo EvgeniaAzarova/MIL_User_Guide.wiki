@@ -77,3 +77,7 @@ Go to the Web Visualization GUI Access page on BIoHPC. https://portal.biohpc.swm
 
 **Navigating The Filesystem**
 ***
+
+•Once you are on the Linux WebGUI, you will need to learn how to interact and navigate it, possibly even via the Command Line. Google is your friend. Be careful though, data is not backed up, and iyou can inadvertently delete all of your data.
+
+•On the top of the GUI, click Places then Home. This will open a new window. Once in a new window, you can press ”Control + L” to see the file path, and to directly navigate the filesystem with the path. This will show up at the top of the browser as shown in Figure 1.4.
