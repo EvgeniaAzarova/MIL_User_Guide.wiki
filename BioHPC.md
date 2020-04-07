@@ -87,3 +87,47 @@ Go to the Web Visualization GUI Access page on BIoHPC. https://portal.biohpc.swm
 
 ``Figure 1.4: A directory in Linux appears like a normal window, regardless of the operating system. Finding the path, and navigating via the path, can be done by pressing ”Control + L”.``
 ***
+
+
+• Personal documents on BioHPC are stored in your /home2/yourUserName directory. This is essentially your own desktop, and the storage in this area is limited so it is best to store smaller files.
+
+• Larger files are saved in the/project/yourDepartmentHere/yourLabHere and/archive/yourDepartmentHerdirectories. All of the Microscopy Innovation Lab data is stored in /archive/MIL/ and I will be responsible for giving you access to these data as necessary.
+
+***
+
+Loading a Module
+***
+
+BioHPC has a large array of different programs, also known as modules, that you can use to execute your research. These must be loaded each time, or you must tell Linux that you want them loaded every time you open a new WebGUI session.
+
+To use BioHPC software modules effectively familiarize yourself with the following commands, which load, unload, list, search for, and display help about modules. Remember that you can contact biohpc-help@utsouthwestern.edu if you are unsure about a module, which version of a module to use, or if you need additional software setup. To interact with these modules, you will need to open a ”Terminal”, which should be available by pressing the ”Applications” button at the top of your screen. Once here, you can interact with the modules as follows:
+
+• module list - This command will tell you which modules you have already loaded.
+
+• module avail - This command tells you all of the available modules that you can interact with. If you scroll through the list, you will find that there are often multiple copies, or different versions. This is intended to permit the use of legacy software (e.g., something that only works with old code), or to isolate special features required by select individuals.
+
+For example, under ImageJ, you will see the following:
+∗ ImageJ/1.47
+∗ mageJ/fiji-20151218
+∗ ImageJ/fiji-20151222
+∗ ImageJ/fiji-20170425
+∗ ImageJ/fiji-20171127-ClearVolume ∗ ImageJ/fiji-20180719
+∗ ImageJ/fiji-20191028
+∗ ImageJ/fiji-ImageJ-MM ∗ ImageJ/latest
+
+•module load module name - Load a module, setting paths and environment in the current session. You will need to specify the exact name of the program. For example, ”module load ImageJ/fiji-20171127-ClearVolume” if you specifically want the version of ImageJ with the data rendering software ClearVolume. Once loaded, you can simply launch ImageJ by typing ”ImageJ” into the command line. Capitalization matters.
+
+•module unload module name - Unload a module, removing it from the current session. E.g., ”module unload ImageJ/fiji-20171127-ClearVolume”
+
+•module help module name - Help notes for a module. E.g., ”module help ImageJ/fiji- 20171127-ClearVolume”
+
+•module –H - Help for the module command
+***
+
+
+Introduction to File Permissions
+***
+
+For security reasons, users are by default only able to modify data that they generated themselves. This minimizes the chances that you will be able to alter or destroy someone else’s data. File permissions are broken down into 3 separate attributes. Read (the ability to open), Write (the ability to save), and Execute (and the ability to execute a file as a program). If you would like to see or modify (if you have the correct permissions) what file permissions a file has, you can simply right- click on it, select properties, and then go to the permissions tab. Alternatively, in Terminal, you can see the permissions by typing ”ls -la /path/to/your/directory”. Terminal will print the permisisons three consecutive times. One for the user, one for the group, and one for everyone. Thus, rwxr–r– means that you, the user, has read/write/execute permissions. The group has read permissions, but the dash indicates that the group does not have write or execute permissions. And again, everyone (e.g., all of BioHPC) has read permissions, but not write or execute. One can also change the permissions in Terminal using the command chmod /urlhttps://en.wikipedia.org/wiki/Chmod. Importantly, you should not give everyone access to read, let alone write, where your data is stored. Data on BioHPC is not backed up and if deleted is irrecoverable. The more people who have access to your files, the more likely this is to happen.
+***
+
