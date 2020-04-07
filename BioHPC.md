@@ -111,7 +111,7 @@ For example, under ImageJ, you will see the following:
 ***
 
 
-Introduction to File Permissions
+**Introduction to File Permissions**
 ***
 
 For security reasons, users are by default only able to modify data that they generated themselves. This minimizes the chances that you will be able to alter or destroy someone else’s data. File permissions are broken down into 3 separate attributes. Read (the ability to open), Write (the ability to save), and Execute (and the ability to execute a file as a program). If you would like to see or modify (if you have the correct permissions) what file permissions a file has, you can simply right- click on it, select properties, and then go to the permissions tab. Alternatively, in Terminal, you can see the permissions by typing ”ls -la /path/to/your/directory”. Terminal will print the permisisons three consecutive times. One for the user, one for the group, and one for everyone. Thus, rwxr–r– means that you, the user, has read/write/execute permissions. The group has read permissions, but the dash indicates that the group does not have write or execute permissions. And again, everyone (e.g., all of BioHPC) has read permissions, but not write or execute. One can also change the permissions in Terminal using the command chmod /urlhttps://en.wikipedia.org/wiki/Chmod. Importantly, you should not give everyone access to read, let alone write, where your data is stored. Data on BioHPC is not backed up and if deleted is irrecoverable. The more people who have access to your files, the more likely this is to happen.
