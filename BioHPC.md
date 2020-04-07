@@ -54,10 +54,18 @@ Go to the Web Visualization GUI Access page on BIoHPC. https://portal.biohpc.swm
 
 •Launch a new WebGUI job type. There are several options, and each one in the list is associated with a brief description as shown in Figure 1.1. For standard use, the 32GB node is sufficient. If you are working with larger datasets, or doing something requiring parallel processing, the 256GB node is necessary. The GPU nodes are only necessary for programs that can utilize it, like CUDA, Ilastik, or Amira. Press the button that specifies to ”Launch Job”. If there are not any available WebGUI nodes, then you will be put on a waiting list and notified when it becomes available.
 
-Figure 1.1: Options provided for different interactive visualization jobs.
+***
+
 ![screenshot1](https://user-images.githubusercontent.com/52466685/78615367-ef810a80-7836-11ea-8a67-4af2a6174f64.png)
+
+``Figure 1.1: Options provided for different interactive visualization jobs.``
+***
 
 • After launching the job, the screen should refresh. It is not uncommon for the job to state that it is ’pending a cluster slot, or provisioning. Please wait...” If it stays this way for more than a few moments, try refreshing your browser. Once successfully launched, you will be presented with a screen as shown in Figure 1.2. Select the link ”Connect with VNC client.” This will download a text file that ends in .vnc to your Downloads folder (or equilvalent). Open this file. You may need to associate it with TurboVNC if the filetype is not recognized by your computer. This should launch a virtual desktop with [TurboVNC](https://www.turbovnc.org/) that resembles the one shown in Figure 1.3. Congratulations, you are now in the matrix.
 
-Figure 1.2: Successfully launched interactive visualization node.
+***
+
 ![screenshot2](https://user-images.githubusercontent.com/52466685/78616064-c8c3d380-7838-11ea-88d9-b0a3bcf04433.png)
+
+``Figure 1.2: Successfully launched interactive visualization node.``
+***
