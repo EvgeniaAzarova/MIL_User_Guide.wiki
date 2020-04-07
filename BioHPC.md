@@ -117,3 +117,12 @@ For example, under ImageJ, you will see the following:
 For security reasons, users are by default only able to modify data that they generated themselves. This minimizes the chances that you will be able to alter or destroy someone else’s data. File permissions are broken down into 3 separate attributes. Read (the ability to open), Write (the ability to save), and Execute (and the ability to execute a file as a program). If you would like to see or modify (if you have the correct permissions) what file permissions a file has, you can simply right- click on it, select properties, and then go to the permissions tab. Alternatively, in Terminal, you can see the permissions by typing ”ls -la /path/to/your/directory”. Terminal will print the permisisons three consecutive times. One for the user, one for the group, and one for everyone. Thus, rwxr–r– means that you, the user, has read/write/execute permissions. The group has read permissions, but the dash indicates that the group does not have write or execute permissions. And again, everyone (e.g., all of BioHPC) has read permissions, but not write or execute. One can also change the permissions in Terminal using the command chmod /urlhttps://en.wikipedia.org/wiki/Chmod. Importantly, you should not give everyone access to read, let alone write, where your data is stored. Data on BioHPC is not backed up and if deleted is irrecoverable. The more people who have access to your files, the more likely this is to happen.
 ***
 
+**How to Get Your Data**
+***
+
+
+All of the data acquired by the Microscopy Innovation Lab will be made available to users in the /archive/MIL/ directory. You will only have read permissions, and you are expected to transfer your data to your own personal or lab directory in a timely fashion. Data left for more than 2 weeks will be deleted in an effort to manage space. There are several methods available for you to get your data.
+
+* Using a WebGUI, one can simply navigate to the /archive/MIL/ directory and copy and paste the data to your own BioHPC directory.
+* Using a WebGUI, one can copy the data to your own directory with the Terminal (recommended for advanced users only). cp -R /archive/MIL/yourLabName/ /project/yourDepartment/yourLab/
+* If you would like to download the data to your local machine (e.g., desktop, laptop), we recommend using FileZilla https://filezilla-project.org/. Once you have the program FileZilla installed on your personal computer, you can connect to BioHPC with the following settings:
