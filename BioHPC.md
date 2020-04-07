@@ -107,13 +107,14 @@ To use BioHPC software modules effectively familiarize yourself with the followi
 • module avail - This command tells you all of the available modules that you can interact with. If you scroll through the list, you will find that there are often multiple copies, or different versions. This is intended to permit the use of legacy software (e.g., something that only works with old code), or to isolate special features required by select individuals.
 
 For example, under ImageJ, you will see the following:
-∗ ImageJ/1.47
-∗ mageJ/fiji-20151218
-∗ ImageJ/fiji-20151222
-∗ ImageJ/fiji-20170425
-∗ ImageJ/fiji-20171127-ClearVolume ∗ ImageJ/fiji-20180719
-∗ ImageJ/fiji-20191028
-∗ ImageJ/fiji-ImageJ-MM ∗ ImageJ/latest
+
+* ∗ ImageJ/1.47
+* ∗ mageJ/fiji-20151218
+* ∗ ImageJ/fiji-20151222
+* ∗ ImageJ/fiji-20170425
+* ∗ ImageJ/fiji-20171127-ClearVolume ∗ ImageJ/fiji-20180719
+* ∗ ImageJ/fiji-20191028
+* ∗ ImageJ/fiji-ImageJ-MM ∗ ImageJ/latest
 
 •module load module name - Load a module, setting paths and environment in the current session. You will need to specify the exact name of the program. For example, ”module load ImageJ/fiji-20171127-ClearVolume” if you specifically want the version of ImageJ with the data rendering software ClearVolume. Once loaded, you can simply launch ImageJ by typing ”ImageJ” into the command line. Capitalization matters.
 
