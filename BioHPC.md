@@ -124,5 +124,17 @@ For security reasons, users are by default only able to modify data that they ge
 All of the data acquired by the Microscopy Innovation Lab will be made available to users in the /archive/MIL/ directory. You will only have read permissions, and you are expected to transfer your data to your own personal or lab directory in a timely fashion. Data left for more than 2 weeks will be deleted in an effort to manage space. There are several methods available for you to get your data.
 
 * Using a WebGUI, one can simply navigate to the /archive/MIL/ directory and copy and paste the data to your own BioHPC directory.
+
 * Using a WebGUI, one can copy the data to your own directory with the Terminal (recommended for advanced users only). cp -R /archive/MIL/yourLabName/ /project/yourDepartment/yourLab/
+
 * If you would like to download the data to your local machine (e.g., desktop, laptop), we recommend using FileZilla https://filezilla-project.org/. Once you have the program FileZilla installed on your personal computer, you can connect to BioHPC with the following settings:
+***
+* Host: lamella.biohpc.swmed.edu
+* Username: Your BioHPC username (not your UTSW username).
+* Password: Your BioHPC password (not your UTSW password).
+* Port: Leave empty, not necessary.
+* Local Site: Where on your computer you would like to download the data.
+* Remote Site: Where on BioHPC your data is located, e.g., /archive/MIL/yourLabName/
+***
+
+* Mounting storage on your Windows PC or Mac. You can mount your home2, project and work space on your PC or Mac to access them directly, just like a local hard disk. Please find directions at BioHPC /urlhttps://portal.biohpc.swmed.edu/content/guides/introduction- biohpc/#mountstorage.
